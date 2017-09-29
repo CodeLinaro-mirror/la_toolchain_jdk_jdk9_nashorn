@@ -1,0 +1,17 @@
+name: "toolchain/jdk/jdk9_nashorn"
+description:
+    "Source for OpenJDK9."
+
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "http://openjdk.java.net/"
+  }
+  url {
+    type: HG
+    value: "http://hg.openjdk.java.net/jdk9/dev/nashorn"
+  }
+  version: "jdk-9+181"
+  last_upgrade_date { year: 2017 month: 9 day: 28 }
+  license_type: RESTRICTED
+}
